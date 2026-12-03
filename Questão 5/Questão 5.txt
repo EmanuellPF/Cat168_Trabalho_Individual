@@ -1,0 +1,45 @@
+MELHOR REDE DE REGRESSAO
+========================
+
+Criterio usado:
+menor RMSE na validacao. O teste fica apenas para avaliacao final.
+
+Repeticao: 18
+Camadas ocultas: (4,)
+Parametros treinaveis: 17
+Ativacao oculta: tanh
+Ativacao saida: linear
+Otimizador: adam
+Taxa de aprendizado: 0.01
+Peso de decaimento: 0.0001
+Paciencia: 20
+Melhor epoca: 1000
+Epocas treinadas: 1000
+
+Metricas na validacao:
+MAE: 0.013343
+MSE: 0.000255
+RMSE: 0.015983
+R2: 0.999622
+
+Metricas no teste:
+MAE: 0.023733
+MSE: 0.000961
+RMSE: 0.030995
+R2: 0.998537
+MAPE: 2.607876 %
+SMAPE: 2.673623 %
+
+Graficos gerados em cada repeticao:
+- real_vs_previsto_treino.png
+- real_vs_previsto_validacao.png
+- real_vs_previsto_teste.png
+- real_vs_previsto_todos.png
+- erro_por_amostra_treino.png
+- erro_por_amostra_validacao.png
+- erro_por_amostra_teste.png
+- erro_por_amostra_todos.png
+- dispersao_real_vs_previsto_treino.png
+- dispersao_real_vs_previsto_validacao.png
+- dispersao_real_vs_previsto_teste.png
+- dispersao_real_vs_previsto_todos.png

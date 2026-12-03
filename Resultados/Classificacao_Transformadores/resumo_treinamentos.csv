@@ -1,0 +1,3 @@
+treinamento;seed;camadas_ocultas;epocas_treinadas;melhor_epoca;criterio_parada;mse_treinamento;acuracia_treinamento;erros_treinamento
+1;14;(5,);200;200;limite de epocas;0,25262173697055773;1,0;0
+2;6;(5,);200;200;limite de epocas;0,2977721993291946;0,9666666666666667;1

@@ -1,0 +1,2 @@
+previsor;arquitetura;camadas;repeticao;seed;ativacao_oculta;ativacao_saida;epocas_treinadas;melhor_epoca;pasta;treino_MAPE;treino_RMSE;treino_MSE;validacao_MAPE;validacao_RMSE;validacao_MSE;MAPE;RMSE;MSE
+camadas_8_4_rep_19;camadas_8_4;(8, 4);19;2425;tanh;linear;1000;1000;resultados_series_temporais\camadas_8_4\repeticao_19;2,4162474684740207;88,67228719824513;7862,7745169680675;2,759279804995327;90,31683042150478;8157,129857386851;7,487824051172638;252,61868512006885;63816,2000717925
